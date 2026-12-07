@@ -14,7 +14,7 @@ printing the version of the `volumito` tool itself:
 
 ```bash
 volumito version
-volumito, version 0.5.0
+volumito, version 0.5.1
 ```
 
 Check that you can connect to the Volumio host by issuing the `info` command:

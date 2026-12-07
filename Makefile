@@ -224,12 +224,12 @@ micromamba-reinstall-e-this-dev-test: \
 upload-production-pypi: \
 	reinstall-e-this-dev-test \
 	clean \
-	build-sdist
+	build-all
 	python3 -m twine upload --repository pypi dist/*
 
 upload-test-pypi: \
 	reinstall-e-this-dev-test \
 	clean \
-	build-sdist
+	build-all
 	python3 -m twine upload --repository testpypi dist/*
 
