@@ -110,7 +110,7 @@ from volumito.clients import (
 # CLI installs its own), the records go nowhere, silently
 logging.getLogger("volumito").addHandler(logging.NullHandler())
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "Alberto Pettarin"
 __email__ = "alberto@albertopettarin.it"
 
