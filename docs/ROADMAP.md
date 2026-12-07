@@ -45,14 +45,11 @@ Rough plan, broken down by milestone:
 ## v2.0.0
 
 - CLI: code review/cleanup
-
-## v3.0.0
-
 - Establish a CI/CD workflow for the `volumito` package
 - Establish a CI/CD workflow for the Sphinx documentation
 - Review info for contributors
 
-## v4.0.0
+## v3.0.0
 
 - Add an interactive TUI for human users (in addition to the one-shot CLI)
 
