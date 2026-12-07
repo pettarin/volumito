@@ -84,7 +84,7 @@ For the `volumito` (client) version, use the `version` command:
 
 ```bash
 volumito version
-volumito, version 0.5.1
+volumito, version 1.0.0
 ```
 
 #### System Execute

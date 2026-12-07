@@ -8,7 +8,14 @@ All notable changes to this project will be documented in this file.
 > and this project adheres to
 > [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.5.0] - 2026-12-07
+## [1.0.0] - 2026-12-07
+
+### Changed
+
+- Release as `1.0.0` (production ready) on `pypi.org`
+
+
+## [0.5.1] - 2026-12-07
 
 ### Changed
 
