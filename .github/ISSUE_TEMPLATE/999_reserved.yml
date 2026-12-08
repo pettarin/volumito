@@ -1,0 +1,19 @@
+name: Reserved Issue Template
+description: This is a reserved issue template, do not use it, please.
+title: "[Reserved]: "
+labels: ["reserved"]
+projects: []
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a reserved issue template: cancel the issue you are creating, please.
+  - type: checkboxes
+    id: agreetococ
+    attributes:
+      label: Code Of Conduct
+      description: By submitting this report, you agree to follow the [Code of Conduct of volumito](https://github.com/pettarin/volumito?tab=coc-ov-file).
+      options:
+        - label: I agree to follow the Code of Conduct of volumito
+          required: true
