@@ -66,18 +66,12 @@ body:
       default: 3
     validations:
       required: true
-  - type: dropdown
-    id: oses
+  - type: input
+    id: os
     attributes:
-      label: Is the documentation change specific to certain operating systems? Select one or more options.
-      multiple: true
-      options:
-        - Linux
-        - MacOS
-        - Windows
-        - (any)
-        - (other)
-      default: 3
+      label: Operating System
+      description: Is the documentation change specific to a certain operating system?
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOs 27', etc."
     validations:
       required: true
   - type: checkboxes

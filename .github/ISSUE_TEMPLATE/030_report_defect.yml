@@ -28,25 +28,12 @@ body:
       value: I expected this to happen instead.
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: version
     attributes:
       label: Version
-      description: What version of volumito are you using?
-      options:
-        - 1.0.0 (latest release)
-        - 0.5.1
-        - 0.5.0
-        - 0.4.0
-        - 0.3.1
-        - 0.3.0
-        - 0.2.0
-        - 0.1.1
-        - 0.1.0
-        - main
-        - devel
-        - (other)
-      default: 0
+      description: What version of volumito are you using? (Run `volumito version` to know.)
+      placeholder: "'1.0.0', '0.5.0', 'devel', 'latest', 'main', '<git commit hash>', etc."
     validations:
       required: true
   - type: dropdown
@@ -62,18 +49,12 @@ body:
       default: 2
     validations:
       required: true
-  - type: dropdown
-    id: oses
+  - type: input
+    id: os
     attributes:
-      label: What operating systems are you seeing the problem on? Select one or more options.
-      multiple: true
-      options:
-        - Linux
-        - MacOS
-        - Windows
-        - (any)
-        - (other)
-      default: 3
+      label: Operating System
+      description: What operating systems are you seeing the problem on?
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOs 27', etc."
     validations:
       required: true
   - type: dropdown
@@ -82,9 +63,9 @@ body:
       label: What version of Python are you seeing the problem on? Select one or more options.
       multiple: true
       options:
-        - Python 3.16 (main)
-        - Python 3.15 (prerelease)
-        - Python 3.14 (latest release)
+        - Python 3.16
+        - Python 3.15
+        - Python 3.14
         - Python 3.13
         - (any)
         - (other)
