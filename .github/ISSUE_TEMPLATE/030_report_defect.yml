@@ -54,7 +54,7 @@ body:
     attributes:
       label: Operating System
       description: What operating systems are you seeing the problem on?
-      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOs 27', etc."
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOS 27', etc."
     validations:
       required: true
   - type: dropdown

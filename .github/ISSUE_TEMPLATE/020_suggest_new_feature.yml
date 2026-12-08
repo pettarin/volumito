@@ -60,7 +60,7 @@ body:
     attributes:
       label: Operating System
       description: Is the new feature or enhancement specific to a certain operating system? If so, please specify it.
-      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOs 27', etc."
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOS 27', etc."
     validations:
       required: true
   - type: checkboxes

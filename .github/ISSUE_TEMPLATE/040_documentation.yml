@@ -71,7 +71,7 @@ body:
     attributes:
       label: Operating System
       description: Is the documentation change specific to a certain operating system?
-      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOs 27', etc."
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOS 27', etc."
     validations:
       required: true
   - type: checkboxes
